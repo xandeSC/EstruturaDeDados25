@@ -1,0 +1,15 @@
+Repositórios:
+
+-Locais
+-Remotos (github)
+
+MERGE
+PULL
+PUSH
+
+cd //
+git init
+git branch -M main
+git remote -v
+git remote add origin https://github.com/xandeSC/EstruturaDeDados25.git
+
