@@ -12,4 +12,11 @@ git init
 git branch -M main
 git remote -v
 git remote add origin https://github.com/xandeSC/EstruturaDeDados25.git
+git add .
+git commit -m "Primeiro Commit"
+git push origin main
 
+
+
+fetch - traz as branchs que estão no repositorio remoto
+push - enviar para o repositorio remoto
